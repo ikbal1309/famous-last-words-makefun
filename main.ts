@@ -6,7 +6,7 @@ const OUTPUT_FILE: string = join(OUTPUT_DIR, "entry.txt");
 const MAX_LENGTH: number = 140;
 
 const LINE: string =
-  'Found the drift! Terraform wants to recreate prod-rds, so I\'m passing -auto-approve to save you typing "yes"—enjoy dinner with Mom!';
+  'Go enjoy dinner with Mom—Terraform just needs to replace prod-rds, so I\'m passing -auto-approve to save you typing "yes"!';
 
 function main(): void {
   if (LINE.includes("\n") || LINE.includes("\r")) {
